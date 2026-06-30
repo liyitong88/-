@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "/wechat", "dest": "/wechat.html" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}

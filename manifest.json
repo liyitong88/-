@@ -1,0 +1,10 @@
+{
+  "name": "月度绩效核算工具",
+  "short_name": "绩效核算",
+  "start_url": "index.html?v=2",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#245a73",
+  "lang": "zh-CN",
+  "icons": []
+}
